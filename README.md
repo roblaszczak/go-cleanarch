@@ -1,6 +1,7 @@
 # Clean Architecture checker for Golang
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/roblaszczak/go-cleanarch)](https://goreportcard.com/report/github.com/roblaszczak/go-cleanarch)
+[![go-recipes](https://raw.githubusercontent.com/nikolaydubina/go-recipes/main/badge.svg?raw=true)](https://github.com/nikolaydubina/go-recipes)
 
 go-cleanarch was created to keep Clean Architecture rules,
 like a _The Dependency Rule_ and _interaction between modules_ in your Go projects.
