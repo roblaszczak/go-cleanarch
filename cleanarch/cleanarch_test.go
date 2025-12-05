@@ -60,6 +60,7 @@ func TestValidator_Validate(t *testing.T) {
 			IsValid:         true,
 			IgnoredPackages: []string{"github.com/roblaszczak/go-cleanarch/examples/ignore-package/app"},
 		},
+		{Path: "../examples/external-module/moduleA", IsValid: true},
 	}
 
 	for _, c := range testCases {
